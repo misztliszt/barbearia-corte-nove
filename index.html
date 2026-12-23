@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbearia Corte Nove: corte, barba e agendamento</title>
+  <meta name="description" content="Barbearia Corte Nove: corte na tesoura, degradê e barba na navalha. Veja os preços e simule um agendamento. Projeto de portfólio de um negócio fictício.">
+  <meta name="theme-color" content="#12343B">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Barbearia Corte Nove">
+  <meta property="og:description" content="Corte, barba e preço na parede. Projeto de portfólio de um negócio fictício.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+  <meta property="og:image:alt" content="Interior de uma barbearia">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23B8322A'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23E8B23A' stroke-width='3'/%3E%3Cpath d='M40 30a8 8 0 1 1-8-10 9 9 0 0 1 9 10c0 9-5 14-13 15' fill='none' stroke='%23EEF1EC' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&amp;family=Karla:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="faixa topo-linha">
+      <a class="marca" href="#inicio">Corte Nove</a>
+      <button type="button" class="menu-botao" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <ul>
+          <li><a href="#servicos">Serviços e preços</a></li>
+          <li><a href="#equipe">Equipe</a></li>
+          <li><a href="#endereco">Endereço e horários</a></li>
+          <li><a class="botao" href="#agendar">Agendar horário</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section id="inicio" class="abertura">
+      <div class="faixa abertura-grade">
+        <div class="letreiro">
+          <h1><span>Barbearia</span> <span>Corte</span> <span>Nove</span></h1>
+          <p>Tesoura, máquina e navalha. Toalha quente na barba e o preço pintado na parede, do jeito que sempre foi.</p>
+          <a class="botao botao-grande" href="#agendar">Agendar horário</a>
+        </div>
+
+        <section id="servicos" class="quadro" aria-labelledby="titulo-servicos">
+          <h2 id="titulo-servicos">Serviços e preços</h2>
+          <table>
+            <thead class="so-leitor">
+              <tr><th scope="col">Serviço</th><th scope="col">Preço</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Corte na tesoura <small>40 min</small></th><td>R$ 50</td></tr>
+              <tr><th scope="row">Degradê na máquina <small>40 min</small></th><td>R$ 45</td></tr>
+              <tr><th scope="row">Barba na navalha <small>30 min</small></th><td>R$ 40</td></tr>
+              <tr><th scope="row">Corte e barba <small>1 h 10 min</small></th><td>R$ 80</td></tr>
+              <tr><th scope="row">Corte infantil <small>até 10 anos</small></th><td>R$ 35</td></tr>
+              <tr><th scope="row">Pezinho e acabamento <small>15 min</small></th><td>R$ 20</td></tr>
+              <tr><th scope="row">Sobrancelha <small>10 min</small></th><td>R$ 15</td></tr>
+            </tbody>
+          </table>
+          <p class="quadro-rodape">Aceitamos Pix, cartão e dinheiro</p>
+        </section>
+      </div>
+    </section>
+
+    <div class="listras" aria-hidden="true"></div>
+
+    <div class="fotos">
+      <img class="foto-larga" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" alt="Salão de barbearia com cadeiras de barbeiro diante dos espelhos" width="1200" height="800" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="Barbeiro fazendo a barba de um cliente com navalha" width="800" height="800" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="Tesoura, pentes e máquinas de corte sobre a bancada" width="800" height="800" loading="lazy">
+    </div>
+
+    <section id="equipe" class="equipe" aria-labelledby="titulo-equipe">
+      <div class="faixa">
+        <h2 id="titulo-equipe">Quem segura a navalha</h2>
+        <ul>
+          <li>
+            <h3>Zeca Andrade</h3>
+            <p>Trinta anos de tesoura. Faz o social, o topete e o corte que o seu avô pedia.</p>
+          </li>
+          <li>
+            <h3>Tião Moreira</h3>
+            <p>O homem da barba: toalha quente, navalha e desenho sem pressa.</p>
+          </li>
+          <li>
+            <h3>Rafa Nogueira</h3>
+            <p>Degradê, risco e cabelo crespo. Traga a foto de referência, se quiser.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="endereco" class="endereco azulejo" aria-labelledby="titulo-endereco">
+      <div class="faixa">
+        <div class="placa">
+          <h2 id="titulo-endereco">Endereço e horários</h2>
+          <div class="placa-grade">
+            <address>
+              Rua das Navalhas, 99<br>
+              Bairro do Pente Fino<br>
+              Cidade Fictícia<br>
+              Telefone: (00) 90000-0009
+            </address>
+            <dl>
+              <div><dt>Segunda a sexta</dt><dd>9h às 20h</dd></div>
+              <div><dt>Sábado</dt><dd>9h às 18h</dd></div>
+              <div><dt>Domingo</dt><dd>Fechado</dd></div>
+            </dl>
+          </div>
+          <p>Endereço e telefone são inventados: a barbearia não existe.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="agendar" class="agendar" aria-labelledby="titulo-agendar">
+      <div class="faixa faixa-estreita">
+        <h2 id="titulo-agendar">Agendar horário</h2>
+        <p>Esta é uma demonstração: nada é enviado nem guardado. Todos os campos são obrigatórios.</p>
+        <noscript><p class="aviso">Ative o JavaScript para simular o agendamento.</p></noscript>
+
+        <form id="formulario" novalidate autocomplete="off">
+          <div id="resumo-erros" class="aviso" tabindex="-1" hidden></div>
+          <div class="campos">
+            <div class="campo">
+              <label for="servico">Serviço</label>
+              <select id="servico" required aria-describedby="erro-servico">
+                <option value="">Escolha o serviço</option>
+                <option>Corte na tesoura</option>
+                <option>Degradê na máquina</option>
+                <option>Barba na navalha</option>
+                <option>Corte e barba</option>
+                <option>Corte infantil</option>
+                <option>Pezinho e acabamento</option>
+                <option>Sobrancelha</option>
+              </select>
+              <p class="erro" id="erro-servico"></p>
+            </div>
+            <div class="campo">
+              <label for="barbeiro">Barbeiro</label>
+              <select id="barbeiro" required aria-describedby="erro-barbeiro">
+                <option value="">Escolha o barbeiro</option>
+                <option>Zeca Andrade</option>
+                <option>Tião Moreira</option>
+                <option>Rafa Nogueira</option>
+                <option>Sem preferência</option>
+              </select>
+              <p class="erro" id="erro-barbeiro"></p>
+            </div>
+            <div class="campo">
+              <label for="data">Data</label>
+              <input type="date" id="data" required aria-describedby="dica-data erro-data">
+              <p class="dica" id="dica-data">Domingo não abrimos.</p>
+              <p class="erro" id="erro-data"></p>
+            </div>
+            <div class="campo">
+              <label for="horario">Horário</label>
+              <select id="horario" required aria-describedby="dica-horario erro-horario">
+                <option value="">Escolha o horário</option>
+              </select>
+              <p class="dica" id="dica-horario">Os horários aparecem depois da data.</p>
+              <p class="erro" id="erro-horario"></p>
+            </div>
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" required maxlength="80" aria-describedby="erro-nome">
+              <p class="erro" id="erro-nome"></p>
+            </div>
+            <div class="campo">
+              <label for="telefone">Telefone com DDD</label>
+              <input type="tel" id="telefone" required maxlength="20" inputmode="tel" aria-describedby="dica-telefone erro-telefone">
+              <p class="dica" id="dica-telefone">Exemplo: (00) 90000-0000</p>
+              <p class="erro" id="erro-telefone"></p>
+            </div>
+          </div>
+          <button type="submit" class="botao botao-grande" disabled>Confirmar agendamento</button>
+        </form>
+
+        <div id="confirmacao" class="confirmacao" tabindex="-1" hidden>
+          <h3>Agendamento simulado</h3>
+          <p id="confirmacao-texto"></p>
+          <p>É só uma demonstração de portfólio: nenhum horário foi reservado e nenhum dado foi enviado ou guardado.</p>
+          <button type="button" class="botao" id="novo">Fazer outro agendamento</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="faixa">
+      <p>Projeto de portfólio. Negócio fictício.</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
